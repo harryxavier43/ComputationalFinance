@@ -24,6 +24,7 @@
 
   <body>
     <nav>
+      <div class="notice"><%= notice %></div>
       <%= link_to "Home", root_path %>
       <%= button_to "Log out", session_path, method: :delete if authenticated? %>
     </nav>
