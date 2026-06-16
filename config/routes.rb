@@ -8,8 +8,6 @@ Rails.application.routes.draw do
   end
 
   resource :unsubscribe, only: [ :show ]
-  
+
   root "products#index"
-
-
 end
