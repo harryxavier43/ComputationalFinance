@@ -19,7 +19,7 @@ Vagrant.configure("2") do |config|
     end
 
     web.vm.network "private_network", ip: "192.168.56.10"
-    web.vm.network "forwarded_port", guest: 80, host: 8080
+    web.vm.network "forwarded_port", guest: 3000, host: 3000
     web.vm.synced_folder ".", "/vagrant", type: "virtualbox"
 
     
