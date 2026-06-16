@@ -25,3 +25,15 @@ Things you may want to cover:
 
 sudo apt update
 sudo apt upgrade -y
+
+// For normal connection to server
+
+  config.force_ssl = false
+  sudo ./bin/rails s -b 0.0.0.0  -p 80
+
+// For secure connection over the server
+
+mkcert computationalfinance.edu localhost 127.0.0.1 ::1
+
+
+

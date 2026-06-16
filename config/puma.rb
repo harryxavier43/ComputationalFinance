@@ -39,3 +39,10 @@ plugin :solid_queue if ENV["SOLID_QUEUE_IN_PUMA"]
 # Specify the PID file. Defaults to tmp/pids/server.pid in development.
 # In other environments, only set the PID file if requested.
 pidfile ENV["PIDFILE"] if ENV["PIDFILE"]
+
+if ENV["RAILS_ENV"] == "development"
+  ssl_bind "0.0.0.0", "443",
+    key:  "config/certs/computationalfinance.edu+3-key.pem",
+    cert: "config/certs/computationalfinance.edu+3.pem",
+    verify_mode: 'none'
+end
