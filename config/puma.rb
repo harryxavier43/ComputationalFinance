@@ -44,5 +44,5 @@ if ENV["RAILS_ENV"] == "development"
   ssl_bind "0.0.0.0", "443",
     key:  "config/certs/computationalfinance.edu+3-key.pem",
     cert: "config/certs/computationalfinance.edu+3.pem",
-    verify_mode: 'none'
+    verify_mode: "none"
 end
