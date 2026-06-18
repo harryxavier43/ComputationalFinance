@@ -7,3 +7,10 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+User.destroy_all
+
+User.create!(email_address: "admin@example.com") do |user|
+  user.password = "secret"
+  user.password_confirmation = "secret"
+end

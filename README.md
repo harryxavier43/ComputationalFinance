@@ -36,4 +36,7 @@ sudo apt upgrade -y
 mkcert computationalfinance.edu localhost 127.0.0.1 ::1
 
 
+docker build -t my-rails8-app:latest .
+docker run -e "SECRET_KEY_BASE=" -p 3000:3000 -it my-rails8-app:latest
+
 
